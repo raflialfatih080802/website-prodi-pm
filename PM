@@ -1,0 +1,14 @@
+website-prodi-pm/
+│
+├── index.html
+├── profil.html
+├── berita.html
+├── mahasiswa.html
+├── layanan.html
+├── kontak.html
+│
+├── css/
+│   └── style.css
+│
+└── img/
+    └── logo-uin.png   (nanti kamu isi logo resmi UIN)
